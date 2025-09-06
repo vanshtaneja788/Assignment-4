@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events - Rhythm2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(135deg,#fff8e1,#f3e5f5);
+      color:#333;
+    }
+    header{
+      background:#c2185b;
+      color:#fff;
+      padding:15px 20px;
+      position:sticky;top:0;z-index:1000;
+    }
+    header .container{
+      display:flex;align-items:center;justify-content:space-between;
+      max-width:1200px;margin:auto;
+    }
+    #logo{font-size:1.6rem;font-weight:700;color:#fff;}
+    nav ul{display:flex;gap:20px;list-style:none;}
+    nav a{color:#fff;font-weight:500;transition:0.3s;}
+    nav a:hover,nav a.active{color:#ffeb3b;}
+
+    /* Hero */
+    .hero-events{
+      height:40vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      text-align:center;
+      background:url('https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+      color:#fff;position:relative;
+    }
+    .hero-events::after{
+      content:"";position:absolute;top:0;left:0;width:100%;height:100%;
+      background:rgba(0,0,0,0.55);
+    }
+    .hero-events h1,.hero-events p{position:relative;z-index:1;}
+    .hero-events h1{font-size:2.3rem;margin-bottom:10px;animation:fadeIn 1.5s;}
+    .hero-events p{font-size:1.1rem;}
+
+    @keyframes fadeIn {
+      from{opacity:0;transform:translateY(20px);}
+      to{opacity:1;transform:translateY(0);}
+    }
+
+    /* Events Grid */
+    .events-section{padding:60px 20px;text-align:center;}
+    .events-section h2{font-size:2rem;margin-bottom:40px;color:#c2185b;}
+    .events-grid{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;max-width:1100px;margin:auto;
+    }
+    .event-card{
+      background:#fff;border-radius:12px;overflow:hidden;
+      box-shadow:0 4px 15px rgba(0,0,0,0.15);
+      transition:transform 0.3s,box-shadow 0.3s;
+    }
+    .event-card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 8px 25px rgba(0,0,0,0.25);
+    }
+    .event-card img{
+      width:100%;height:180px;object-fit:cover;
+    }
+    .event-card h3{font-size:1.3rem;color:#c2185b;margin:15px 0 10px;}
+    .event-card p{font-size:0.95rem;padding:0 15px 20px;color:#555;}
+
+    footer{
+      background:#c2185b;color:#fff;text-align:center;padding:15px;margin-top:40px;
+    }
+    footer p{font-size:0.9rem;}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <a href="index.html" id="logo">Rhythm2025</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html" class="active">Events</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-events">
+    <h1>Our Exciting Events</h1>
+    <p>Explore the diverse cultural extravaganza of Rhythm2025</p>
+  </section>
+
+  <!-- Events -->
+  <section class="events-section">
+    <h2>Featured Competitions</h2>
+    <div class="events-grid">
+      <div class="event-card">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Singing Event">
+        <h3>Singing Star</h3>
+        <p>Unleash your voice and mesmerize the audience with soulful melodies and powerful performances.</p>
+      </div>
+      <div class="event-card">
+        <img src="https://images.unsplash.com/photo-1611435263641-4656c4b188c3?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Dance Event">
+        <h3>Dance Battle</h3>
+        <p>From hip-hop to classical, showcase your moves and set the stage on fire with your energy.</p>
+      </div>
+      <div class="event-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKus_GndNsAfyJl9SSmHC0FIdbW0xx_q-3cQ&s" alt="Drama Event">
+        <h3>Drama Fiesta</h3>
+        <p>Express, act, and bring stories to life through plays, skits, and captivating stage acts.</p>
+      </div>
+      <div class="event-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0lulwHLAuYwC6UiOK73ZxItqjcxmcSNlHQ&s" alt="Art Event">
+        <h3>Art Attack</h3>
+        <p>Showcase your creativity through painting, sketching, and artistic masterpieces that inspire.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Rhythm2025. All Rights Reserved. Designed by Vansh Taneja.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Rhythm2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Poppins',sans-serif;background:#fafafa;color:#333;}
+
+    header{
+      background:#c2185b;color:#fff;padding:15px 20px;
+      position:sticky;top:0;z-index:1000;
+    }
+    header .container{display:flex;align-items:center;justify-content:space-between;max-width:1200px;margin:auto;}
+    #logo{font-size:1.6rem;font-weight:700;color:#fff;}
+    nav ul{display:flex;gap:20px;list-style:none;}
+    nav a{color:#fff;font-weight:500;transition:0.3s;}
+    nav a:hover,nav a.active{color:#ffeb3b;}
+    .nav-toggle{display:none;}
+
+    /* HERO */
+    .hero{
+      height:55vh;
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      text-align:center;
+      background:url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover; /* ✍ Contact Image */
+      color:#fff;position:relative;
+    }
+    .hero::after{
+      content:"";position:absolute;top:0;left:0;width:100%;height:100%;
+      background:rgba(0,0,0,0.55);
+    }
+    .hero h1,.hero p{position:relative;z-index:1;}
+    .hero h1{font-size:2.5rem;margin-bottom:10px;}
+    .hero p{font-size:1.2rem;}
+
+    /* CONTACT SECTION */
+    .contact-section{max-width:1100px;margin:auto;padding:60px 20px;display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+    .contact-info h2,.contact-form h2{color:#c2185b;margin-bottom:20px;font-size:2rem;}
+    .contact-info p{margin-bottom:15px;font-size:1rem;}
+    .contact-info strong{color:#c2185b;}
+    iframe{width:100%;height:250px;border:0;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.15);}
+
+    .contact-form form{background:#fff;padding:30px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.15);}
+    label{display:block;margin-bottom:8px;font-weight:600;color:#444;}
+    input,textarea{
+      width:100%;padding:12px;margin-bottom:18px;border:1px solid #ccc;border-radius:8px;font-size:1rem;
+      transition:0.3s;
+    }
+    input:focus,textarea:focus{outline:none;border-color:#c2185b;box-shadow:0 0 6px rgba(194,24,91,0.4);}
+    button{
+      display:block;width:100%;padding:14px;background:#c2185b;color:#fff;border:none;
+      border-radius:8px;font-size:1.1rem;font-weight:600;cursor:pointer;transition:0.3s;
+    }
+    button:hover{background:#ad1457;}
+
+    /* FOOTER */
+    footer{background:#c2185b;color:#fff;text-align:center;padding:15px;margin-top:40px;}
+    footer p{font-size:0.9rem;}
+
+    /* RESPONSIVE */
+    @media(max-width:900px){.contact-section{grid-template-columns:1fr;}}
+    @media(max-width:768px){
+      nav ul{display:none;flex-direction:column;gap:10px;background:#ad1457;position:absolute;top:60px;right:20px;padding:15px;border-radius:8px;}
+      nav ul.show{display:flex;}
+      .nav-toggle{display:block;background:none;border:none;cursor:pointer;}
+      .hamburger{width:25px;height:3px;background:#fff;display:block;position:relative;}
+      .hamburger::after,.hamburger::before{content:"";width:25px;height:3px;background:#fff;position:absolute;left:0;}
+      .hamburger::before{top:-8px;}
+      .hamburger::after{top:8px;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <a href="index.html" id="logo">Rhythm2025</a>
+      <div class="nav-container">
+        <button class="nav-toggle" aria-label="toggle navigation"><span class="hamburger"></span></button>
+        <nav id="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you. Reach out with queries or suggestions!</p>
+  </section>
+
+  <!-- CONTACT INFO + FORM -->
+  <section class="contact-section">
+    <!-- INFO -->
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p><strong>Email:</strong> rhythmfest2025@gmail.com</p>
+      <p><strong>Phone:</strong> +91 4465443554</p>
+      <p><strong>Address:</strong> TIET, Patiala, Punjab, India</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.285!2d76.3683!3d30.3398!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDIwJzIzLjMiTiA3NsKwMjInMDUuOSJF!5e0!3m2!1sen!2sin!4v1633851482920!5m2!1sen!2sin"></iframe>
+    </div>
+
+    <!-- FORM -->
+    <div class="contact-form">
+      <h2>Send a Message</h2>
+      <form>
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Rhythm2025. All Rights Reserved. Designed by Vansh Taneja.</p>
+    </div>
+  </footer>
+
+  <!-- JS for mobile nav -->
+  <script>
+    const toggle=document.querySelector('.nav-toggle');
+    const navMenu=document.querySelector('#main-nav ul');
+    toggle.addEventListener('click',()=>{navMenu.classList.toggle('show');});
+  </script>
+</body>
+</html>

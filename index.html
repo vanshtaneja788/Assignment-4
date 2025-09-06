@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rhythm2025 - College Annual Cultural Fest</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(135deg,#fff3e0,#ede7f6);
+      color:#333;
+    }
+    a{text-decoration:none;color:inherit;}
+
+    /* ===== HEADER ===== */
+    header{
+      background:#c2185b;
+      color:#fff;
+      padding:15px 20px;
+      position:sticky;top:0;z-index:1000;
+    }
+    header .container{
+      display:flex;align-items:center;justify-content:space-between;
+      max-width:1200px;margin:auto;
+    }
+    #logo{font-size:1.6rem;font-weight:700;color:#fff;}
+    nav ul{display:flex;gap:20px;list-style:none;}
+    nav a{color:#fff;font-weight:500;transition:0.3s;}
+    nav a:hover,nav a.active{color:#ffeb3b;}
+    .nav-toggle{display:none;}
+
+    /* ===== HERO ===== */
+    .hero-main{
+      height:70vh;
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      text-align:center;
+      background:url('https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+      color:#fff;
+      position:relative;
+    }
+    .hero-main::after{
+      content:"";position:absolute;top:0;left:0;width:100%;height:100%;
+      background:rgba(0,0,0,0.55);
+    }
+    .hero-main h1,.hero-main p,.hero-main a{position:relative;z-index:1;}
+    .hero-main h1{font-size:2.5rem;margin-bottom:10px;animation:fadeIn 1.5s ease;}
+    .hero-main p{font-size:1.1rem;margin:5px 0;}
+    .cta-button{
+      display:inline-block;margin-top:15px;
+      padding:12px 25px;
+      background:#ff5722;color:#fff;border-radius:30px;font-weight:600;
+      transition:0.3s;
+    }
+    .cta-button:hover{background:#e64a19;}
+
+    @keyframes fadeIn {
+      from{opacity:0;transform:translateY(30px);}
+      to{opacity:1;transform:translateY(0);}
+    }
+
+    /* ===== FEATURES ===== */
+    .features-section{
+      padding:50px 20px;text-align:center;
+      background:#fafafa;
+    }
+    .features-section h2{font-size:2rem;margin-bottom:30px;color:#c2185b;}
+    .features-grid{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;max-width:1100px;margin:auto;
+    }
+    .feature-card{
+      background:#fff;padding:25px;border-radius:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      transition:transform 0.3s, box-shadow 0.3s;
+    }
+    .feature-card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    }
+    .feature-card .icon{font-size:2rem;margin-bottom:10px;}
+
+    /* ===== VIDEO ===== */
+    #hero-video{max-width:1100px;margin:60px auto;padding:0 20px;text-align:center;}
+    #hero-video h2{font-size:2rem;margin-bottom:20px;color:#c2185b;}
+    #hero-video video{
+      width:100%;height:65vh;object-fit:cover;
+      border-radius:12px;box-shadow:0 8px 25px rgba(0,0,0,0.25);
+      animation:zoomIn 1.2s ease;
+    }
+    @keyframes zoomIn{
+      from{transform:scale(0.9);opacity:0;}
+      to{transform:scale(1);opacity:1;}
+    }
+
+    /* ===== FOOTER ===== */
+    footer{
+      background:#c2185b;color:#fff;text-align:center;padding:15px;
+    }
+    footer p{font-size:0.9rem;}
+
+    /* ===== RESPONSIVE ===== */
+    @media(max-width:768px){
+      nav ul{display:none;flex-direction:column;gap:10px;background:#ad1457;position:absolute;top:60px;right:20px;padding:15px;border-radius:8px;}
+      nav ul.show{display:flex;}
+      .nav-toggle{display:block;background:none;border:none;cursor:pointer;}
+      .hamburger{width:25px;height:3px;background:#fff;display:block;position:relative;}
+      .hamburger::after,.hamburger::before{
+        content:"";width:25px;height:3px;background:#fff;position:absolute;left:0;
+      }
+      .hamburger::before{top:-8px;}
+      .hamburger::after{top:8px;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container">
+      <a href="index.html" id="logo">Rhythm2025</a>
+      <div class="nav-container">
+        <button class="nav-toggle" aria-label="toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+        <nav id="main-nav">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-main">
+      <h1>Celebrate Culture, Music & Art</h1>
+      <p><strong>November 12-13, 2025</strong></p>
+      <p>Join us for the most vibrant cultural festival of the year – Rhythm2025, full of music, dance, drama, and unforgettable memories!</p>
+      <a href="register.html" class="cta-button">Join the Celebration</a>
+    </section>
+
+    <!-- Features -->
+    <section class="features-section">
+      <div class="container">
+        <h2>Highlights of Rhythm2025</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="icon">🎶</div>
+            <h3>Musical Nights</h3>
+            <p>Experience electrifying performances by student bands, solo singers, and guest artists.</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">💃</div>
+            <h3>Dance Competitions</h3>
+            <p>From classical to hip-hop, showcase your moves and win the spotlight on stage.</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">🎭</div>
+            <h3>Drama & Arts</h3>
+            <p>Enjoy stage plays, stand-up comedy, and art exhibitions that will leave you inspired.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section id="hero-video" class="container">
+      <h2>Relive the Magic</h2>
+      <video controls poster="https://images.pexels.com/photos/167636/pexels-photo-167636.jpeg">
+        <source src="videos/CulturalHighlights.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Rhythm2025. All Rights Reserved. Designed by Vansh Taneja.</p>
+    </div>
+  </footer>
+
+  <!-- JS for mobile nav -->
+  <script>
+    const toggle=document.querySelector('.nav-toggle');
+    const navMenu=document.querySelector('#main-nav ul');
+    toggle.addEventListener('click',()=>{navMenu.classList.toggle('show');});
+  </script>
+
+</body>
+</html>
